@@ -1,0 +1,43 @@
+MARKETING CAMPAIGN DASHBOARD — as of 2026-11-29
+
+TOTALS
+  Campaigns: 6
+  Total spend: $5,600.00
+  Total revenue: $16,300.00
+  Blended ROAS: 2.91x
+  Impressions: 530,000
+  Clicks: 15,100
+  Conversions: 251
+  Blended CPA: $22.31
+  CTR: 2.85%
+
+PER CHANNEL
+  Email        spend $250.00  revenue $1,500.00  ROAS 6.00x  CPA $5.00
+  Google Ads   spend $2,200.00  revenue $8,960.00  ROAS 4.07x  CPA $19.64
+  LinkedIn     spend $1,100.00  revenue $1,200.00  ROAS 1.09x  CPA $73.33
+  Meta         spend $1,350.00  revenue $3,240.00  ROAS 2.40x  CPA $25.00
+  TikTok       spend $700.00  revenue $1,400.00  ROAS 2.00x  CPA $35.00
+
+CAMPAIGNS
+  Google Search — Sneakers     Google Ads   live  spend $1,800.00 / $2,000.00  ROAS 3.20x  [Keep]
+      ROAS 3.20 meets the 3.00 target — hold steady.
+  Meta Spring Sale             Meta         live  spend $1,350.00 / $1,500.00  ROAS 2.40x  [Pause]
+      ROAS 2.40 is below the 2.50 target and CPA is above target — losing on both efficiency and cost.
+  TikTok Viral Launch          TikTok       live  spend $700.00 / $800.00  ROAS 2.00x  [Fix]
+      ROAS 2.00 meets the 2.00 target but CPA is above target — fix targeting or landing page before scaling.
+  Email Welcome Series         Email        live  spend $250.00 / $300.00  ROAS 6.00x  [Scale]
+      ROAS 6.00 beats the 4.00 target by 20% or more — put more budget behind it.
+  LinkedIn B2B Leads           LinkedIn     live  spend $1,100.00 / $1,200.00  ROAS 1.09x  [Pause]
+      ROAS 1.09 is below the 1.50 target and CPA is above target — losing on both efficiency and cost.
+  Google Brand Search          Google Ads   live  spend $400.00 / $500.00  ROAS 8.00x  [Scale]
+      ROAS 8.00 beats the 5.00 target by 20% or more — put more budget behind it.
+
+ALERTS (8)
+  [INFO] Google Search — Sneakers: Ends in 1 day(s) with unspent budget — reallocate or extend it.
+  [INFO] Meta Spring Sale: Ends in 1 day(s) with unspent budget — reallocate or extend it.
+  [WARNING] Meta Spring Sale: ROAS below the 2.50 target for 4 consecutive week(s) — review creative and targeting.
+  [INFO] TikTok Viral Launch: Ends in 1 day(s) with unspent budget — reallocate or extend it.
+  [INFO] Email Welcome Series: Ends in 1 day(s) with unspent budget — reallocate or extend it.
+  [INFO] LinkedIn B2B Leads: Ends in 1 day(s) with unspent budget — reallocate or extend it.
+  [WARNING] LinkedIn B2B Leads: ROAS below the 1.50 target for 4 consecutive week(s) — review creative and targeting.
+  [INFO] Google Brand Search: Ends in 1 day(s) with unspent budget — reallocate or extend it.

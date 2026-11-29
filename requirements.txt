@@ -1,0 +1,2 @@
+# Python standard library only — no third-party dependencies.
+# This file is intentionally empty of packages.
